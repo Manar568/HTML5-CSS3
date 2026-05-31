@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <nav>
+        <ul>
+            <li>
+
+                <a href=""> <i class="fa-solid fa-house-chimney"></i></a>
+            </li>
+            <li>
+
+                <a href=""><i class="fa-solid fa-magnifying-glass"></i></a>
+            </li>
+            <li>
+                <a href=""><i class="fa-solid fa-envelope"></i></a>
+            </li>
+            <li>
+                <a href=""><i class="fa-solid fa-earth-americas"></i></a>
+            </li>
+            <li>
+                <a href=""><i class="fa-solid fa-trash-can"></i></a>
+            </li>
+        </ul>
+    </nav>
+
+
+
+    <!-- 22222222222222222222222222222222222 -->
+
+
+
+
+    <div class="container">
+
+        <img src="./Files/istockphoto-1154932003-612x612.jpg" alt="" id="profileImg">
+        <div class="name">
+            <p>jane Row <button id="btn">x</button></p>
+
+        </div>
+
+    </div>
+
+
+
+
+    <div class="fan">
+
+        <img src="./Files/fan.png" alt="" width="250" height="200" id="fanImg">
+
+        <button id="speed0">0</button>
+        <button id="speed1">1</button>
+        <button id="speed2">2</button>
+        <button id="speed3">3</button>
+
+    </div>
+
+
+    <div class="heart">
+
+
+        <img src="./Files/heart-shape-love-symbol-free-vector.jpg" alt="" width="250" height="250">
+    </div>
+
+
+
+    <!-- svg -->
+    <svg viewBox="0 0 200 200" width="400" height="400" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="100" cy="100" fill="yellow" r="78" stroke="black" stroke-width="3" />
+        <g class="eyes">
+            <circle cx="61" cy="82" r="12" id="rightEye" data-name="Right Eye" />
+            <circle cx="127" cy="82" r="12" id="leftEye" data-name="Left Eye" />
+        </g>
+        <path d="m136.81 116.53c.69 26.17-64.11 42-81.52-.73" style="fill:none; stroke: black; stroke-width: 3;"
+            id="mouth" data-name="Mouth" />
+    </svg>
+
+
+
+    <div id="tooltip"></div>
+
+
+
+<!--  canvas-->
+
+
+    <div class="canvas">
+        <canvas id="board" width="500" height="250"></canvas>
+        <input type="color" id="colorPicker">
+        <br><br>
+        <img src="./Files/Faces/face1.png">
+        <img src="./Files/Faces/face2.png">
+        <img src="./Files/Faces/face3.png">
+        <img src="./Files/Faces/face4.png">
+        <img src="./Files/Faces/face5.png">
+        <img src="./Files/Faces/face6.png">
+    </div>
+
+
+    <script src="/script.js"></script>
+</body>
+
+</html>

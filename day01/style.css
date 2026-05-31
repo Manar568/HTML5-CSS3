@@ -1,0 +1,82 @@
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+form input{
+    padding: 20px;
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid gray;
+
+
+
+
+}
+textarea{
+
+   padding: 20px;
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid gray;
+}
+form button{
+
+    padding: 12px 30px;
+    border: none;
+    background-color: rgba(187, 187, 187, 0.788);
+}
+#contact{
+    font-size: 50px;
+    letter-spacing: 5px;
+    margin: 0px;
+
+
+}
+#p1{
+color: rgb(36, 117, 117);
+font-size: 20px;
+}
+#p2{
+
+}
+#sp1{
+    color: lightgreen;
+}
+#sp2{
+    color: lightsalmon;
+}
+#sp3{
+    color: rgba(114, 80, 114, 0.829);
+}
+#sp4{
+    color:rgba(253, 127, 43, 0.753) ;
+}
+
+/********************************/
+.container{
+    border: 1px solid black;
+    padding: 25px 10px;
+}
+.container details{
+    border-bottom: 1px solid black;
+    padding: 10px ;
+
+    
+}
+.container summary{
+    padding: 10px;
+}
+/************************************/
+#myDialog{
+
+text-align: center;
+
+}
+#myDialog p{
+    font-size: 20px;
+}
+#help{
+    font-size: 20px;
+
+    padding: 15px 50px;
+    background-color: rgb(62, 146, 214);
+}

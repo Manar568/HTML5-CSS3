@@ -1,0 +1,179 @@
+*{
+    margin: 0px auto;
+    padding: 0 auto;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav{
+height: 70px;
+background-color: rgb(247, 248, 248);
+align-content: center;
+
+}
+nav a{
+float: left;
+margin-left: 25px;
+font-size: 20px;
+padding-top: 10px;
+text-decoration: none;
+color: black;
+
+}
+nav a:hover{
+    text-decoration: underline;
+    color: #fc3368;
+}
+#cover{
+
+    height: 1200px ;
+    background:url("./cover.jpg");
+    background-position: center;
+    align-content: center;
+    
+}
+#cover h1{
+    color: white;
+    font-size: 100px;
+    padding-left: 300px;
+    text-shadow: -5px 0px 10px #fc3368 , 5px 0px 10px  #2cccc4;
+    letter-spacing: 10px;
+
+
+
+
+}
+
+
+#cover h3{
+    color: #2cccc4;
+    font-size: 40px;
+    
+    padding-left: 500px;
+    
+
+
+
+
+}
+form{
+    padding-left: 500px;
+
+}
+form input{
+    padding: 10px 130px;
+
+    border-radius: 30px;
+}
+#submit{
+    padding: 10px 190px; 
+    border-radius: 30px;
+    background-color: #2cccc4;
+}
+#label{
+height: 500px;
+
+    
+}
+#label h3{
+    writing-mode: vertical-lr;
+    padding-top: 100px;
+    font-size: 50px;
+    position: relative;
+    right: 200px;
+    
+
+
+}
+#label button{
+position: relative;
+/* top: 30px; */
+left:1000px;
+bottom: 150px;
+padding: 10px 20px;
+border-radius: 30px;
+border: none;
+background-color: #2259e9;
+color: white;
+
+}
+#power{
+height: 500px;
+    background: linear-gradient( #2cccc4,#15425c);
+    text-align: center;
+    align-content: center;
+}
+#power h3{
+
+    color: white;
+    font-size: 140px;
+}
+
+
+#icons{
+
+height: 200px;
+background-color: #fef0e5;
+}
+
+
+@font-face {
+    font-family: grav;
+    src: url('./GravitasOne-Regular.ttf');
+}
+#fontSec{
+padding: 40px;
+height: 500px;
+
+
+}
+#fontSec h3{
+    
+width: 60%;
+float: left;
+font-size: 60px;
+padding-top: 200px;
+ /* font-family: "Gravitas One", serif; */
+ font-family: grav;
+}
+#fontSec img{
+    
+width: 220px;
+height: 470px;
+float: right;
+
+
+}
+footer{
+
+    height: 150px;
+    background-color: #333333;
+    padding: 30px;
+    text-align: center;
+    align-content: center;
+}
+footer p{
+    color: white;
+    padding: 20px;
+}
+footer hr{
+
+    border: .2px solid grey;
+    /* color: rgb(77, 73, 73); */
+}
+#icons{
+    padding: 10px;
+    padding-left: 250px;
+}
+#icons div{
+width: 20%;
+float: left;
+padding-top: 50px;
+
+}
+div i{
+
+    font-size: 50px;
+    padding-left: 40px;
+}
+
